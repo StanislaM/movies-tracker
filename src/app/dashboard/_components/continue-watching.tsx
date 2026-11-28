@@ -7,6 +7,7 @@ import AddMediaModal from "./add-media-modal";
 import MarkWatchedButton from "./mark-watched-button";
 import { Skeleton } from "@/src/components/ui/skeleton";
 import { Suspense } from "react";
+import Error from "@/src/components/error";
 
 const ContinueWatchingSkeleton = async () => {
   return <Skeleton className="h-100 w-full rounded-3xl" />;
@@ -16,7 +17,7 @@ async function ContinueWatchingContent() {
   const res = await getContinueWatching();
 
   if (!res.isOk) {
-    return null;
+    return <Error />;
   }
 
   if (res.data === null) {
