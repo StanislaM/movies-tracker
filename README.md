@@ -21,7 +21,7 @@
 | --- | --- |
 | ![Dashboard with continue watching and saved for later](docs/screenshots/dashboard.png) | ![My list with poster cards and filters](docs/screenshots/my-list.png) |
 
-| Media details | Add a title |
+| Media details | Add a movie |
 | --- | --- |
 | ![Media details and edit form](docs/screenshots/media-page.png) | ![Add a movie modal](docs/screenshots/add-form.png) |
 
