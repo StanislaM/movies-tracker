@@ -2,9 +2,8 @@
 
 **A personal film & series tracker — every story you've watched, want to watch, or never want to forget.**
 
-> **Live demo:** _[add your deployed URL here]_
+> **Live demo:** _[https://movies-tracker-zeta.vercel.app]_
 
-<!-- TODO: replace with the production host, e.g. https://frame.example.com -->
 
 [![Next.js](https://img.shields.io/badge/Next.js-16-000000?logo=nextdotjs&logoColor=white)](https://nextjs.org)
 [![React](https://img.shields.io/badge/React-19-149ECA?logo=react&logoColor=white)](https://react.dev)
@@ -15,8 +14,6 @@
 ---
 
 ## Screenshots
-
-<!-- Add images to docs/screenshots/ and replace the placeholders below. -->
 
 | Landing                                      | Dashboard                                         |
 | -------------------------------------------- | ------------------------------------------------- |
