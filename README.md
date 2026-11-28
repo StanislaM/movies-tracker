@@ -4,7 +4,6 @@
 
 > **Live demo:** _[https://movies-tracker-zeta.vercel.app]_
 
-
 [![Next.js](https://img.shields.io/badge/Next.js-16-000000?logo=nextdotjs&logoColor=white)](https://nextjs.org)
 [![React](https://img.shields.io/badge/React-19-149ECA?logo=react&logoColor=white)](https://react.dev)
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
@@ -15,15 +14,15 @@
 
 ## Screenshots
 
-![Frame landing page — "Remember every story your love."](docs/screenshots/home.png)
+![Frame landing page — "Remember every story your love."](docs/screenshots/home.webp)
 
-| Dashboard | My list |
-| --- | --- |
-| ![Dashboard with continue watching and saved for later](docs/screenshots/dashboard.png) | ![My list with poster cards and filters](docs/screenshots/my-list.png) |
+| Dashboard                                                                                | My list                                                                 |
+| ---------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
+| ![Dashboard with continue watching and saved for later](docs/screenshots/dashboard.webp) | ![My list with poster cards and filters](docs/screenshots/my-list.webp) |
 
-| Media details | Add a movie |
-| --- | --- |
-| ![Media details and edit form](docs/screenshots/media-page.png) | ![Add a movie modal](docs/screenshots/add-form.png) |
+| Media details                                                    | Add a movie                                          |
+| ---------------------------------------------------------------- | ---------------------------------------------------- |
+| ![Media details and edit form](docs/screenshots/media-page.webp) | ![Add a movie modal](docs/screenshots/add-form.webp) |
 
 ---
 
