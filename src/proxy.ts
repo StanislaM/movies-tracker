@@ -18,6 +18,7 @@ export default async function proxy(req: NextRequest) {
     const isValid = await decryptToken(sessionToken);
     if (!isValid) {
       await logout();
+      (await cookies()).delete("session");
       return NextResponse.redirect(new URL("/login", req.nextUrl));
     }
   }
