@@ -13,7 +13,7 @@ import {
 import { db } from "@/src/prisma/db";
 import { isSqlQueryError } from "@/src/lib/utils";
 import { cookies } from "next/headers";
-import { createSession, getSession } from "./session";
+import { clearExpiredSessions, createSession, getSession } from "./session";
 
 //#region Register
 export async function register(
@@ -150,6 +150,9 @@ export async function login(
         data: null,
       };
     }
+
+    // Cleaning expired sessions
+    await clearExpiredSessions(user.id);
 
     // Successfully logged in
     return {

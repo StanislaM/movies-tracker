@@ -6,6 +6,7 @@ import { cookies } from "next/headers";
 import { decryptToken, encryptToken } from "./jwt";
 import { Temporal } from "@js-temporal/polyfill";
 
+//#region Create Session
 export async function createSession(userId: string): Promise<boolean> {
   try {
     const sessionToken = await encryptToken(userId);
@@ -13,7 +14,7 @@ export async function createSession(userId: string): Promise<boolean> {
     const session = await db.orm.public.Session.create({
       tokenHash: sessionToken,
       expiresAt: Temporal.Instant.fromEpochMilliseconds(
-        Date.now() + 2 * 24 * 60 * 60 * 1000,
+        Date.now() + 30 * 24 * 60 * 60 * 1000,
       ),
       user: (t) => t.connect({ id: userId }),
     });
@@ -37,7 +38,8 @@ export async function createSession(userId: string): Promise<boolean> {
     return false;
   }
 }
-
+// #endregion
+// #region Get Session
 export async function getSession(): Promise<SessionData> {
   // Get session token
   const cookieStore = await cookies();
@@ -78,3 +80,17 @@ export async function getSession(): Promise<SessionData> {
     return null;
   }
 }
+// #endregion
+//#region Clear Expired Sessions
+export async function clearExpiredSessions(id: string) {
+  try {
+    await db.orm.public.Session.where(
+      (s) =>
+        s.userId.eq(id) &&
+        s.expiresAt.lte(Temporal.Instant.fromEpochMilliseconds(Date.now())),
+    ).deleteAll();
+  } catch {
+    return false;
+  }
+}
+// #endregion
