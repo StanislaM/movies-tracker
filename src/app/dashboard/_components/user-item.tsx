@@ -34,6 +34,7 @@ import { useState } from "react";
 import { toast } from "sonner";
 import z, { ZodError } from "zod";
 import NewPasswordForm from "./new-password-form";
+import { StatusCodes } from "http-status-codes";
 
 type UserItem = {
   name: string;
@@ -89,6 +90,11 @@ export default function UserItem({ email, name }: UserItem) {
   const logoutHandler = async () => {
     setIsLogoutPending(true);
     const res = await logout();
+
+    if (res.status === StatusCodes.UNAUTHORIZED) {
+      toast.warning("Session expired");
+      router.push("/login");
+    }
 
     if (res.isOk) {
       router.push("/");
