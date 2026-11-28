@@ -15,13 +15,15 @@
 
 ## Screenshots
 
-| Landing                                      | Dashboard                                         |
-| -------------------------------------------- | ------------------------------------------------- |
-| _(placeholder: `docs/screenshots/home.png`)_ | _(placeholder: `docs/screenshots/dashboard.png`)_ |
+![Frame landing page — "Remember every story your love."](docs/screenshots/home.png)
 
-| My list                                         | Media details                                      |
-| ----------------------------------------------- | -------------------------------------------------- |
-| _(placeholder: `docs/screenshots/my-list.png`)_ | _(placeholder: `docs/screenshots/media-page.png`)_ |
+| Dashboard | My list |
+| --- | --- |
+| ![Dashboard with continue watching and saved for later](docs/screenshots/dashboard.png) | ![My list with poster cards and filters](docs/screenshots/my-list.png) |
+
+| Media details | Add a title |
+| --- | --- |
+| ![Media details and edit form](docs/screenshots/media-page.png) | ![Add a movie modal](docs/screenshots/add-form.png) |
 
 ---
 
