@@ -18,8 +18,8 @@ export default function AddMediaModal() {
 
   return (
     <Dialog open={isOpen} onOpenChange={setIsOpen}>
-      <DialogTrigger className="bg-primary text-primary-foreground hover:bg-primary/80 flex items-center rounded-md px-2 py-1.5 text-sm font-medium transition">
-        <Plus height={16} />
+      <DialogTrigger className="bg-primary text-primary-foreground hover:bg-primary/80 flex items-center rounded-md px-3 py-1.5 text-sm font-medium transition">
+        <Plus height={16} width={16} />
         <span className="hidden sm:inline">Add movie</span>
       </DialogTrigger>
       <DialogContent className="max-h-[calc(100dvh-20px)] overflow-y-auto md:w-xl md:max-w-xl!">
