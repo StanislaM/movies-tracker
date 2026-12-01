@@ -49,7 +49,12 @@ export default function MideItemInfoModal({
               />
             ) : (
               <div className="from-muted to-muted-foreground/10 xs:w-50 relative aspect-3/4 w-full overflow-hidden rounded-t-2xl bg-linear-45 from-40% lg:w-60">
-                <span className="animate-marquee absolute top-1/2 -translate-y-1/2 text-8xl font-extrabold text-nowrap uppercase">
+                <span
+                  style={{
+                    animationDuration: `${item.title.length > 64 ? item.title.length / 2 : item.title.length / 1.5}s`,
+                  }}
+                  className="animate-marquee absolute top-1/2 -translate-y-1/2 text-8xl font-extrabold text-nowrap uppercase"
+                >
                   {item.title}
                 </span>
               </div>
