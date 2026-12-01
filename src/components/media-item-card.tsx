@@ -225,6 +225,7 @@ export default function MediaItemCard({
         <Link
           className="hover:text-primary truncate transition hover:underline"
           href={`/dashboard/my-list/${id}`}
+          title={title}
         >
           {title}
         </Link>
