@@ -58,12 +58,12 @@ export default async function WelcomePage() {
               </Button>
             </Link>
           ) : (
-            <Link href="/register" aria-label="to-sign-up-page">
+            <Link href="/login" aria-label="to-sign-up-page">
               <Button
                 size="lg"
                 className="shadow-accent px-4 font-semibold shadow-2xl"
               >
-                Sign Up
+                Log In
               </Button>
             </Link>
           )}
@@ -81,7 +81,7 @@ export default async function WelcomePage() {
             build a library that feels entirely yours.
           </p>
           <div className="mb-16 flex w-full flex-col items-center gap-x-4 gap-y-2 sm:flex-row">
-            <Link href={session ? "/dashboard" : "/login"}>
+            <Link href={session ? "/dashboard" : "/register"}>
               <Button className="group relative gap-x-3 px-5 py-6 text-lg">
                 Start tracking
                 <ChevronRight className="group-hover:text-secondary absolute top-0 right-6 size-9 h-full opacity-0 transition duration-300 group-hover:opacity-100" />
