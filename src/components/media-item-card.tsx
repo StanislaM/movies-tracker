@@ -183,7 +183,12 @@ export default function MediaItemCard({
           />
         ) : (
           <div className="from-muted to bg-muted-foreground/10 relative aspect-3/4 h-full w-full overflow-hidden bg-linear-45 from-40%">
-            <span className="animate-marquee absolute top-1/2 -translate-y-1/2 text-8xl font-extrabold text-nowrap uppercase">
+            <span
+              style={{
+                animationDuration: `${title.length > 64 ? title.length / 2 : title.length / 1.5}s`,
+              }}
+              className="animate-marquee text-accent-foreground/93 absolute top-1/2 -translate-y-1/2 text-8xl font-extrabold text-nowrap uppercase"
+            >
               {title}
             </span>
           </div>
@@ -216,10 +221,11 @@ export default function MediaItemCard({
           />
         </Button>
       </div>
-      <div className="mb-0.5 flex items-center justify-between">
+      <div className="mb-0.5 flex items-center justify-between truncate">
         <Link
-          className="hover:text-primary transition hover:underline"
+          className="hover:text-primary truncate transition hover:underline"
           href={`/dashboard/my-list/${id}`}
+          title={title}
         >
           {title}
         </Link>

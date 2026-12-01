@@ -18,7 +18,7 @@ import {
 } from "@/src/components/ui/select";
 import { useIsMobile } from "@/src/hooks/use-mobile";
 import { genres, mediaItemTypes, watchingStatuses } from "@/src/types";
-import { Bookmark } from "lucide-react";
+import { BadgeCheck, Bookmark, Film, Layers } from "lucide-react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { useState, useTransition } from "react";
 
@@ -176,13 +176,7 @@ export default function Filters() {
   }
 
   return (
-    <div className="relative flex gap-x-3">
-      <div className="text-primary absolute -bottom-2 left-0 -z-10 flex w-full justify-between text-7xl font-bold uppercase opacity-10">
-        {"Filters".split("").map((letter) => (
-          <span key={letter}>{letter}</span>
-        ))}
-      </div>
-
+    <div className="flex gap-x-3">
       {/* Type */}
       <div className="flex flex-col items-start">
         <span className="text-muted-foreground text-xs">Type</span>
@@ -190,8 +184,9 @@ export default function Filters() {
           onValueChange={(value) => setFilter("type", value as string)}
           disabled={isPending}
         >
-          <SelectTrigger>
+          <SelectTrigger className="relative pl-8">
             <SelectValue className="capitalize" placeholder="Media type" />
+            <Film className="absolute top-1/2 left-2 -translate-y-1/2" />
           </SelectTrigger>
           <SelectContent>
             <SelectGroup>
@@ -215,8 +210,9 @@ export default function Filters() {
           onValueChange={(value) => setFilter("genre", value as string)}
           disabled={isPending}
         >
-          <SelectTrigger>
+          <SelectTrigger className="relative pl-8">
             <SelectValue className="capitalize" placeholder="Genre" />
+            <Layers className="absolute top-1/2 left-2 -translate-y-1/2" />
           </SelectTrigger>
           <SelectContent>
             <SelectGroup>
@@ -240,8 +236,9 @@ export default function Filters() {
           onValueChange={(value) => setFilter("status", value as string)}
           disabled={isPending}
         >
-          <SelectTrigger>
+          <SelectTrigger className="relative pl-8">
             <SelectValue className="capitalize" placeholder="Status" />
+            <BadgeCheck className="absolute top-1/2 left-2 -translate-y-1/2" />
           </SelectTrigger>
           <SelectContent>
             <SelectGroup>
@@ -263,6 +260,7 @@ export default function Filters() {
         <span className="text-muted-foreground text-xs">Saved</span>
         <Button
           size="icon-lg"
+          className="h-8.5"
           variant={isSaved ? "default" : "secondary"}
           onClick={() => {
             setFilter("saved", !isSaved ? "true" : null);

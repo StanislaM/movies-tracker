@@ -32,7 +32,7 @@ export const convertToPartOfDay = (hours: number) => {
   if (hours >= 18 && hours < 24) {
     return "evening";
   }
-  if (hours >= 24 && hours < 6) {
+  if (hours >= 0 && hours < 6) {
     return "night";
   }
 
