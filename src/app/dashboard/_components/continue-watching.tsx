@@ -36,7 +36,7 @@ async function ContinueWatchingContent() {
             render={<Link href="/dashboard/my-list">My List</Link>}
             variant="outline"
           />
-          <span className="font-bold">|</span>
+          <span className="text-muted-foreground font-bold">|</span>
           {/* Add movie button */}
           <AddMediaModal />
         </div>
