@@ -21,7 +21,7 @@ export default function MideItemInfoModal({
 
   return (
     <Dialog onOpenChange={(state) => !state && onCloseAction()} defaultOpen>
-      <DialogContent className="xs:w-100 xs:max-w-140! max-h-[calc(100dvh-20px)] w-full max-w-77.5! overflow-y-auto md:w-120 lg:w-fit">
+      <DialogContent className="xs:max-w-106.25! max-h-[calc(100dvh-20px)] w-full! max-w-77.5! overflow-y-auto sm:w-max! sm:max-w-156.25!">
         <DialogHeader>
           <DialogTitle className="flex items-center gap-x-1 text-xl">
             <Info height={18} /> Info
@@ -67,9 +67,9 @@ export default function MideItemInfoModal({
             </div>
           </div>
 
-          <div className="flex flex-col gap-y-2">
+          <div className="xs:mt-0 mt-2 flex flex-col gap-y-2">
             {/* TITLE */}
-            <h3 className="text-primary max-w-60 font-serif text-4xl wrap-anywhere">
+            <h3 className="text-primary xs:text-xl max-w-80 font-serif text-2xl wrap-anywhere sm:text-4xl">
               {item.title}
             </h3>
 
