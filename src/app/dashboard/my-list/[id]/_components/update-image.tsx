@@ -85,30 +85,32 @@ export default function UpdateImage({ imgUrl, imgKey, id }: UpdateImageProps) {
         </div>
       ) : // If new image uploaded
       newImage ? (
-        <div className="group/update-img relative cursor-pointer rounded-2xl">
-          <Image
-            alt="movie-image"
-            src={URL.createObjectURL(newImage) || ""}
-            width={300}
-            height={400}
-            className="aspect-3/4 w-full rounded-2xl object-cover transition group-hover/update-img:opacity-50"
-          />
-          <ImageUp className="absolute top-1/2 left-1/2 h-15 w-15 -translate-x-1/2 -translate-y-1/2 opacity-0 transition group-hover/update-img:opacity-100" />
-          {/* Cancel new image */}
-          <div
-            className="bg-destructive absolute top-5 right-5 flex h-10 w-10 items-center justify-center rounded-full opacity-0 transition group-hover/update-img:opacity-100 hover:scale-125 [@media(hover:none)]:opacity-100"
-            onClick={() => setNewImage(null)}
-          >
-            <X />
+        <>
+          <div className="group/update-img relative cursor-pointer rounded-2xl">
+            <Image
+              alt="movie-image"
+              src={URL.createObjectURL(newImage) || ""}
+              width={300}
+              height={400}
+              className="aspect-3/4 w-full rounded-t-2xl object-cover transition group-hover/update-img:opacity-50"
+            />
+            <ImageUp className="absolute top-1/2 left-1/2 h-15 w-15 -translate-x-1/2 -translate-y-1/2 opacity-0 transition group-hover/update-img:opacity-100" />
+            {/* Cancel new image */}
+            <div
+              className="bg-destructive absolute top-5 right-5 flex h-10 w-10 items-center justify-center rounded-full opacity-0 transition group-hover/update-img:opacity-100 hover:scale-125 [@media(hover:none)]:opacity-100"
+              onClick={() => setNewImage(null)}
+            >
+              <X />
+            </div>
           </div>
-          {/* Confirm new image */}
-          <div
-            className="bg-primary absolute right-5 bottom-5 flex h-10 w-10 items-center justify-center rounded-full opacity-0 transition group-hover/update-img:opacity-100 hover:scale-125 [@media(hover:none)]:opacity-100"
+          {/* Confirm new image  */}
+          <Button
             onClick={updateImageHandler}
+            className="w-full rounded-t-none"
           >
-            <Check />
-          </div>
-        </div>
+            <Check /> Upload image
+          </Button>
+        </>
       ) : // Show uploaded image
       imgUrl ? (
         <div
